@@ -14,7 +14,7 @@ Kods ar komentāriem, lai izveidotu prasīto "date-picker":
 
 <img width="878" alt="capture" src="https://user-images.githubusercontent.com/31922091/39471025-a13caf56-4d49-11e8-8a2c-98442f3789df.PNG">
 
-Nospiežot uz "date-picker" izvēlnes, pirmais datums, kas tiek piedāvāts, ir 2018. gada 1. jūnijs:
+"Date-picker" izvēlnes logā pirmais piedāvātais datums ir 2018. gada 1. jūnijs:
 
 <img width="256" alt="cap" src="https://user-images.githubusercontent.com/31922091/39471097-fa581080-4d49-11e8-8348-906d268f67d8.PNG">
 
