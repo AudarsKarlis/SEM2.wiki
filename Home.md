@@ -5,6 +5,7 @@ Vismaz trīs date-pickeri ar kodu un schreenshotu.
    * uztaisīt kodu, shreenshotu,
    * ielikt githubā kodu, schreenshotu.
 ## "Date-picker" ar noklusētu sākuma datumu
+Kods ar komentāriem, lai izveidotu prasīto "date-picker":
 
 ```javascript
 <base href="https://raw-dot-custom-elements.appspot.com/vaadin/vaadin-date-picker/v3.0.0-beta3/vaadin-date-picker/">
@@ -16,3 +17,9 @@ Vismaz trīs date-pickeri ar kodu un schreenshotu.
 </vaadin-date-picker> <!--Izveidot iepriekš definēto "vaadin-date-picker" komponentu.-->
 
 ```
+"Schreenshot" no izveidotā koda un "date-picker" izpildes:
+
+<img width="1080" alt="date-picker1" src="https://user-images.githubusercontent.com/31922091/39468872-ea4b263e-4d3d-11e8-8935-73676f5d6cef.PNG">
+
+## "Date-picker" ar noklusētu sākuma datumu
+Nākamais
