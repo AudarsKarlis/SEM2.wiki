@@ -1,9 +1,3 @@
-Welcome to the SEM2 wiki!
-Vismaz trīs date-pickeri ar kodu un schreenshotu.
-
-1. date-pickers:
-   * uztaisīt kodu, shreenshotu,
-   * ielikt githubā kodu, schreenshotu.
 ## "Date-picker" ar noklusētu sākuma datumu
 Kods ar komentāriem, lai izveidotu prasīto "date-picker":
 
