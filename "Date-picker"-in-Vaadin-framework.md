@@ -1,4 +1,4 @@
-## "Date-picker" ar noklusētu sākuma datumu
+## 1. "Date-picker" ar noklusētu sākuma datumu
 Kods ar komentāriem, lai izveidotu prasīto "date-picker":
 
 ```javascript
@@ -20,7 +20,7 @@ Nospiežot uz "date-picker" izvēlnes, pirmais datums, kas tiek piedāvāts, ir 
 
 
 
-## "Date-picker" ar nedēļu numerāciju
+## 2. "Date-picker" ar nedēļu numerāciju
 Kods ar komentāriem, lai izveidotu prasīto "date-picker":
 
 ```javascript
@@ -46,7 +46,7 @@ Kods ar komentāriem, lai izveidotu prasīto "date-picker":
 
 <img width="257" alt="cap1" src="https://user-images.githubusercontent.com/31922091/39471297-1b02d418-4d4b-11e8-8cc8-92855f84f488.PNG">
 
-## "Date-picker" ar iespēju datus ievadīt manuāli (ar klaviatūru)
+## 3. "Date-picker" ar iespēju datus ievadīt manuāli (ar klaviatūru)
 Kods ar komentāriem, lai izveidotu prasīto "date-picker":
 
 ```javascript
