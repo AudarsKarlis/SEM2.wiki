@@ -83,7 +83,7 @@ Kods ar komentāriem, lai izveidotu prasīto "date-picker":
 
 <img width="780" alt="date-picker3" src="https://user-images.githubusercontent.com/31922091/39470458-8495d524-4d46-11e8-896d-b0a57db6126b.PNG">
 
-"Date-picker" izvēlnes lodziņā var ievadīt frāzes "5/13/2014", "today", "in 20 days", "three months from now", "last year", "in half a year", "next week Thursday". Dažās no tām:
+"Date-picker" izvēlnes lodziņā var ievadīt frāzes "5/13/2014", "today", "in 20 days", "three months from now", "last year", "in half a year", "next week Thursday". Dažas no tām:
 
 <img width="242" alt="picker1" src="https://user-images.githubusercontent.com/31922091/39470627-669ffbb6-4d47-11e8-8aca-93b8da424b4d.PNG">
 
